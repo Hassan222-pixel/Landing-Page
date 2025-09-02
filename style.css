@@ -1,0 +1,551 @@
+body {
+  margin: 0;
+  padding: 0 1.5rem;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 30px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header p {
+  margin-left: 5px;
+}
+
+header nav ul {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  padding-right: 45px;
+}
+
+header nav ul li {
+  padding-left: 40px;
+}
+
+/*  header section    */
+
+.header-text {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.header-text h1 {
+  font-size: 4rem;
+}
+
+.header-text p {
+  font-size: 0.9rem;
+  margin: auto;
+  width: 70%;
+  display: block;
+}
+
+.header-text button {
+  color: white;
+  width: 15%;
+  background-color: #285e67;
+  font-size: 1rem;
+  font-weight: 400;
+  border-radius: 22px;
+  cursor: pointer;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  margin-bottom: 30px;
+  margin-top: 20px;
+}
+
+.yoga-img {
+  display: flex;
+  margin: 20px 60px;
+  justify-content: space-between;
+}
+
+.yoga-img img {
+  width: 48%;
+}
+
+.mobile-nav-img {
+  display: none;
+  width: 40px;
+  height: auto;
+}
+
+/* wellbeing  section */
+
+.wellbeing {
+  display: flex;
+  justify-content: space-between;
+  height: 450px;
+  background-color: #f4f4f4;
+  width: 100%;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.text-wellbeing {
+  width: 45%;
+  padding: 30px 120px;
+}
+
+.img-wellbeing {
+  width: 50%;
+  position: relative;
+}
+
+.img-wellbeing img {
+  position: absolute;
+  right: 100px;
+  bottom: 10px;
+}
+
+.features-wellbeing {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 20px;
+}
+
+.features-wellbeing .feature-wellbeing {
+  width: 40%;
+}
+
+.features-wellbeing .feature-wellbeing p {
+  width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.wellbeing h2 {
+  text-align: center;
+  font-size: 35px;
+}
+
+/*  Produce section   */
+
+.produce {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.left-produce {
+  width: 45%;
+}
+
+.right-produce {
+  width: 45%;
+}
+
+.left-produce img {
+  width: 100%;
+}
+
+.feature-produce-row {
+  display: flex;
+}
+
+.feature-produce-row img {
+  margin-right: 10px;
+  margin-bottom: 10px;
+  width: 13%;
+}
+
+.topic-produce h1 {
+  font-size: 40px;
+}
+
+.right-produce {
+  margin: auto 20px;
+}
+
+/*   fruit section    */
+
+.fruits {
+  display: flex;
+  justify-content: space-between;
+  height: 450px;
+  background-color: #f4f4f4;
+  width: 100%;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.fruits-right {
+  width: 45%;
+  padding: 30px 120px;
+}
+
+.fruits-left {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fruit-features {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 20px;
+}
+
+.fruit-features .fruit-feature {
+  width: 40%;
+}
+
+.fruit-features .fruit-feature p {
+  width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.fruits h1 {
+  text-align: center;
+  font-size: 40px;
+}
+
+/*  plants section   */
+
+.plants {
+  position: relative;
+  margin-bottom: 200px;
+}
+
+.plants-screen {
+  background-image: url("./assets/tyler-lastovich-AVzByhROPbs-unsplash 1.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+  height: 670px;
+}
+
+.plants-text {
+  margin: auto;
+  width: 650px;
+  color: white;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+.plants-text button {
+  color: white;
+  width: 30%;
+  background-color: transparent;
+  font-size: 25px;
+  font-weight: 400;
+  border-radius: 22px;
+  cursor: pointer;
+  border: 2px solid white;
+  padding: 10px 20px;
+  margin-bottom: 30px;
+  margin-top: 20px;
+}
+
+.plants-text h1 {
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.plants-features {
+  display: flex;
+  height: 360px;
+  width: 80%;
+  background-color: #fce2d7;
+  align-items: center;
+  justify-content: center;
+  gap: 4rem;
+  border-radius: 20px;
+  position: absolute;
+  bottom: -100px;
+  left: 10%;
+}
+
+.plants-feature p {
+  font-size: 1.3rem;
+}
+
+/*     footer section     */
+
+footer {
+  height: 250px;
+  background-color: #285e67;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 80px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer p {
+  margin-left: 5px;
+}
+
+.footer nav ul {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  padding-right: 45px;
+}
+
+.footer nav ul li {
+  padding-left: 40px;
+  color: white;
+}
+
+.footer .logo p {
+  font-size: 25px;
+  font-weight: 900;
+  color: white;
+}
+/* 
+.socials {
+    width: 20%;
+    display: flex;
+    align-items:center ;
+    justify-content: space-between;
+    
+} */
+
+.social-icons {
+  display: flex;
+  gap: 20px;
+  width: 25%;
+  justify-content: center;
+}
+
+.social-icons a {
+  font-size: 28px;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .header-text h1 {
+    font-size: 2rem;
+  }
+  .header-text p {
+    font-size: 0.7rem;
+  }
+  .header-text button {
+    width: 18%;
+  }
+  .text-wellbeing {
+    width: 100%;
+    padding: 30px 120px;
+  }
+  .img-wellbeing {
+    width: 0%;
+  }
+  .img-wellbeing img {
+    display: none;
+  }
+  .left-produce img {
+    width: 100%;
+    height: 50vh;
+  }
+  .topic-produce h1 {
+    font-size: 1.8rem;
+  }
+  .feature-produce-row img {
+    margin-right: 10px;
+    margin-bottom: 10px;
+    width: 20%;
+  }
+  .feature-produce-row p {
+    font-size: 0.8rem;
+  }
+  .topic-produce p {
+    font-size: 0.9rem;
+  }
+  .fruits-left {
+    width: 0%;
+    display: none;
+  }
+  .fruits-right {
+    width: 100%;
+    padding: 30px 120px;
+  }
+  .plants-features {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 1.5rem;
+    bottom: -120px;
+  }
+  .plants-feature img {
+    height: 4rem;
+  }
+  .plants-feature p {
+    font-size: 1.5rem;
+  }
+  .footer {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+  .social-icons {
+    margin-left: 10%;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  nav {
+    display: none;
+  }
+  .header-text {
+    width: 100%;
+    text-align: center;
+  }
+  .header-text h1 {
+    font-size: 2rem;
+    width: 100%;
+  }
+  .header-text button {
+    width: 28%;
+    font-size: 1rem;
+  }
+  .yoga-img {
+    display: block;
+  }
+  .yoga-img img {
+    width: 100%;
+    height: 35vh;
+  }
+  .mobile-nav-img {
+    display: block;
+    height: 30px;
+    margin-right: 1rem;
+  }
+
+  .img-wellbeing img {
+    display: none;
+  }
+  .wellbeing h2 {
+    text-align: center;
+    font-size: 2rem;
+  }
+  .text-wellbeing {
+    width: 100%;
+    padding: 30px 2rem;
+    height: 100vh;
+  }
+  .img-wellbeing {
+    width: 0%;
+  }
+  .features-wellbeing {
+    flex-direction: column;
+    align-items: center;
+  }
+  .features-wellbeing .feature-wellbeing {
+    width: 80%;
+    text-align: center;
+  }
+  .features-wellbeing .feature-wellbeing p {
+    font-size: 0.9rem;
+  }
+  .left-produce {
+    width: 100%;
+  }
+  .left-produce img {
+    width: 100%;
+    height: 40vh;
+  }
+  .produce {
+    flex-direction: column;
+  }
+  .right-produce {
+    width: 100%;
+  }
+  .topic-produce h1 {
+    font-size: 2.7rem;
+    margin: 0 auto;
+  }
+
+  .feature-produce-row img {
+    margin-right: 10px;
+    margin-bottom: 10px;
+    width: 20%;
+  }
+  .feature-produce-row p {
+    font-size: 0.8rem;
+  }
+  .topic-produce p {
+    font-size: 0.9rem;
+  }
+  .fruits-left {
+    width: 0%;
+  }
+  .fruits-left img {
+    display: none;
+  }
+  .fruits-right {
+    width: 100%;
+    padding: 30px 2rem;
+  }
+  .fruit-features .fruit-feature {
+    width: 70%;
+    text-align: center;
+  }
+  .fruit-features {
+    flex-direction: column;
+    align-items: center;
+  }
+  .fruits h1 {
+    text-align: center;
+    font-size: 2rem;
+  }
+  .plants-screen {
+    height: 470px;
+  }
+  .plants-text {
+    width: 100%;
+  }
+  .plants-text h1 {
+    font-size: 1.5rem;
+    font-weight: 800;
+  }
+  .plants-features {
+    bottom: -800px;
+    flex-wrap: wrap;
+    height: 850px;
+    padding: 1.3rem 0.3rem;
+  }
+  .plants-text button {
+    width: 35%;
+  }
+
+  footer {
+    display: block;
+    text-align: center;
+    margin: 0 auto;
+    margin-top: 900px;
+    justify-content: center;
+  }
+  .social-icons {
+    display: flex;
+    gap: 20px;
+    width: 50%;
+    align-items: center;
+  }
+}
